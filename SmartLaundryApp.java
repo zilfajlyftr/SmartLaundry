@@ -5,7 +5,7 @@ import java.time.LocalDate;             // Untuk manipulasi tanggal modern (lebi
 import java.time.format.DateTimeFormatter; // Untuk format tanggal (yyyy-MM-dd)
 
 /**
- * FILE: SmartLaundryApp.java
+ * FILE: SmartLaundryApp.java........
  * APLIKASI: Smart Laundry (CRUD Transaksi Laundry)
  */
 public class SmartLaundryApp {
